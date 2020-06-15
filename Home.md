@@ -1,1 +1,1 @@
-Welcome to the VRCPL wiki!
+Welcome to the xRCL wiki!
